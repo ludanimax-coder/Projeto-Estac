@@ -1,0 +1,66 @@
+
+body{
+	margin:0;
+	font-family:Arial,sans-serif;
+  
+  background-attachment: fixed;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("guitarra fundo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color:#000000;
+  color:#ffffff;
+	margin:0;
+	font-family:Arial,sans-serif;
+}
+ .navbar ul{list-style-type:none;
+      margin:0;
+	  padding:0;
+	  display: flex;
+	  justify-content: center;	
+}
+ .navbar li{
+	 margin:0 15px;
+ }
+  . navbar a {
+	  display:block;
+	  text-decoration:none;
+	  padding: 15px 10px;
+	  font-weight: bold;
+	  transition: background-color 0;3s color 0.3s;  
+  }
+  .navbar a:hover {
+	  background-color: #d4af37;
+	  color; #1a1a1a;
+	  
+  }
+  
+ .seletor {   width: 200px;
+    height: 200px;
+}
+img {
+  max-width: 300px;
+  height: 100%;
+  object-fit: cover; 
+border-radius: 10px;
+}
+		/* Link normal (não visitado) */
+a:link {
+  color: #0066cc; /* Azul */
+  text-decoration: none; /* Remove o sublinhado, se quiser */
+}
+a:visited {
+  color: #551a8b; /* Roxo */
+}
+a:hover {
+  color: #ff0000; /* Vermelho */
+  text-decoration: underline;
+}
+a:active {
+  color: #ff9900; 
+  
+
+}
+
+
